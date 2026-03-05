@@ -1,0 +1,64 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center; 
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(0deg, #020024 0%, #090979 35%, #00d4ff 100%);
+
+  display: flex;
+  place-items: center;
+}
+
+input[type=number], select {
+  width: 200px;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid black;
+  border-radius: 4px;
+  box-sizing: border-box;
+  background-color: white;
+  color: black;
+}
+
+
+
+button {
+  width: 180px;
+  background-image: linear-gradient(to right, #0083d2, #0723a1);
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+label {
+	cursor: pointer;
+	display: block;
+	padding: 10px;
+	margin: 3px;
+}
+
+.gradient-text {
+  font-weight: bold;
+  background: linear-gradient(to right, #0083d2, #0723a1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.card {
+  background-color: white;
+  box-shadow: 0 10px 20px 0 rgba(0,0,0,0.2);
+  transition: 0.3s;
+  width: 400px;
+  border-radius: 10px;
+  height: 350px;
+  padding: 20px;
+  
+}
+
